@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.env.*
+*.pyc
+/rental-price-prediction/rental_data_exploration_phase2.ipynb
